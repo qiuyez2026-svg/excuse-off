@@ -1,0 +1,9 @@
+Candidates for The One-Line Excuse-Off (all 1-180 chars, one line, English).
+Pick one and put it in main.py as EXCUSE.
+
+1. I flushed the cache to make room, and it generously took the login sessions, the cart, and my confidence with it.
+2. The database migration finished early, so I let it run again for morale. We now have duplicate orders and zero inventory.
+3. I flipped the feature flag at 3 a.m. because the toggle looked bored. Production has been on holiday ever since.
+4. The nightly backup and the hourly cleanup finally met, agreed the database was clutter, and deleted it together.
+5. I deployed on Friday because the calendar said it was safe. The calendar has since been removed from the on-call rotation.
+6. The retry queue got tired of waiting, so it retried everything at once and took the payment service down for company.
